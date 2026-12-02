@@ -1,0 +1,189 @@
+- generic [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - navigation [ref=f7e3]:
+      - generic [ref=f7e4]:
+        - list [ref=f7e5]:
+          - listitem [ref=f7e6]:
+            - link "Recipes" [ref=f7e7] [cursor=pointer]:
+              - /url: /recipes
+          - listitem [ref=f7e8]:
+            - link "Ask Nigella.com" [ref=f7e9] [cursor=pointer]:
+              - /url: /ask
+          - listitem [ref=f7e10]:
+            - link "Tips" [ref=f7e11] [cursor=pointer]:
+              - /url: /tips
+          - listitem [ref=f7e12]:
+            - link "Cookalong" [ref=f7e13] [cursor=pointer]:
+              - /url: /cookalong
+        - list [ref=f7e14]:
+          - listitem [ref=f7e15]:
+            - link "Latest" [ref=f7e16] [cursor=pointer]:
+              - /url: /latest
+          - listitem [ref=f7e17]:
+            - link "Cookbook Corner" [ref=f7e18] [cursor=pointer]:
+              - /url: /cookbook-corner
+          - listitem [ref=f7e19]:
+            - link "Books" [ref=f7e20] [cursor=pointer]:
+              - /url: /books
+          - listitem [ref=f7e21]:
+            - link "Videos" [ref=f7e22] [cursor=pointer]:
+              - /url: /videos
+        - list [ref=f7e24]:
+          - listitem [ref=f7e25]:
+            - link [ref=f7e26] [cursor=pointer]:
+              - /url: https://www.facebook.com/NigellaLawson
+          - listitem [ref=f7e29]:
+            - link [ref=f7e30] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UC7jM43otyf2_Ye_DBrQYKfg
+          - listitem [ref=f7e33]:
+            - link [ref=f7e34] [cursor=pointer]:
+              - /url: https://uk.pinterest.com/nigellalawson
+          - listitem [ref=f7e37]:
+            - link [ref=f7e38] [cursor=pointer]:
+              - /url: https://instagram.com/nigellalawson
+    - navigation [ref=f7e41]:
+      - generic [ref=f7e42]:
+        - paragraph [ref=f7e43]: Hello,
+        - list [ref=f7e44]:
+          - listitem [ref=f7e45]:
+            - link "Your Account" [ref=f7e46] [cursor=pointer]:
+              - /url: /your-account
+          - listitem [ref=f7e47]:
+            - link "Your Bookmarks" [ref=f7e48] [cursor=pointer]:
+              - /url: /your-bookmarks
+          - listitem [ref=f7e49]:
+            - link "Sign out" [ref=f7e50] [cursor=pointer]:
+              - /url: /sign-out
+    - generic [ref=f7e51]:
+      - banner [ref=f7e52]:
+        - generic [ref=f7e53]:
+          - generic [ref=f7e54]: Menu
+          - link [ref=f7e57] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f7e60]:
+            - list [ref=f7e61]:
+              - listitem [ref=f7e62]:
+                - link [ref=f7e63] [cursor=pointer]:
+                  - /url: https://www.facebook.com/NigellaLawson
+              - listitem [ref=f7e66]:
+                - link [ref=f7e67] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UC7jM43otyf2_Ye_DBrQYKfg
+              - listitem [ref=f7e70]:
+                - link [ref=f7e71] [cursor=pointer]:
+                  - /url: https://uk.pinterest.com/nigellalawson
+              - listitem [ref=f7e74]:
+                - link [ref=f7e75] [cursor=pointer]:
+                  - /url: https://instagram.com/nigellalawson
+            - generic [ref=f7e78] [cursor=pointer]
+            - generic [ref=f7e81] [cursor=pointer]: Sign in/up
+      - link "Enter the Christmas Pudding Hunt!" [ref=f7e85] [cursor=pointer]:
+        - /url: /christmas-pudding-hunt
+      - main [ref=f7e89]:
+        - generic [ref=f7e90]:
+          - heading "Oh Dear!" [level=1] [ref=f7e91]
+          - heading "The page you asked for cannot be found" [level=3] [ref=f7e92]
+          - paragraph [ref=f7e93]: (Error 404)
+        - generic [ref=f7e94]:
+          - paragraph [ref=f7e95]: This page has either been removed, or it never existed in the first place.Where would you like to go now?
+          - generic [ref=f7e96]:
+            - link "Back to home page" [ref=f7e97] [cursor=pointer]:
+              - /url: /
+            - generic [ref=f7e98]: or
+            - link "Discover recipes" [ref=f7e99] [cursor=pointer]:
+              - /url: /recipes
+        - generic:
+          - heading [level=2]
+      - option "Select one" [selected]
+      - option "Autumnal"
+      - option "Birthdays"
+      - option "Breakfast"
+      - option "Brunch"
+      - option "Easter"
+      - option "Halloween"
+      - option "Partytime"
+      - option "Passover"
+      - option "Solitary Treats"
+      - option "Summer"
+      - option "Christmas"
+      - option "Thanksgiving"
+      - option "Valentine's Day"
+      - option "Select one" [selected]
+      - option "Comfort"
+      - option "Fun"
+      - option "Impatient"
+      - option "Indulgent"
+      - option "Nibbly"
+      - option "Romantic"
+      - option "Sociable"
+    - generic [ref=f7e101]:
+      - iframe [ref=f7e102]:
+        - generic [ref=f10e1]:
+          - generic:
+            - generic [ref=f10e2]:
+              - generic [ref=f10e3] [cursor=pointer]
+              - img "Nigella's Delicious Desserts | Compilation" [ref=f10e5]
+            - 'generic "Next video: Nigella''s Delicious Desserts | Compilation" [ref=f10e10]'
+      - generic [ref=f7e103] [cursor=pointer]: ×
+  - contentinfo [ref=f7e109]:
+    - generic [ref=f7e111]:
+      - paragraph [ref=f7e112]: Follow Nigella on
+      - list [ref=f7e113]:
+        - listitem [ref=f7e114]:
+          - link [ref=f7e115] [cursor=pointer]:
+            - /url: https://www.facebook.com/NigellaLawson
+        - listitem [ref=f7e118]:
+          - link [ref=f7e119] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC7jM43otyf2_Ye_DBrQYKfg
+        - listitem [ref=f7e122]:
+          - link [ref=f7e123] [cursor=pointer]:
+            - /url: https://uk.pinterest.com/nigellalawson
+        - listitem [ref=f7e126]:
+          - link [ref=f7e127] [cursor=pointer]:
+            - /url: https://instagram.com/nigellalawson
+    - generic [ref=f7e131]:
+      - list [ref=f7e132]:
+        - listitem [ref=f7e133]:
+          - link "Terms" [ref=f7e134] [cursor=pointer]:
+            - /url: /terms-and-conditions
+        - listitem [ref=f7e135]:
+          - link "Privacy" [ref=f7e136] [cursor=pointer]:
+            - /url: /privacy-policy
+        - listitem [ref=f7e137]:
+          - link "Cookies" [ref=f7e138] [cursor=pointer]:
+            - /url: /cookie-policy
+        - listitem [ref=f7e139]:
+          - link "Advertisers" [ref=f7e140] [cursor=pointer]:
+            - /url: /advertisers
+        - listitem [ref=f7e141]:
+          - link "Contact" [ref=f7e142] [cursor=pointer]:
+            - /url: /contact
+      - paragraph [ref=f7e143]:
+        - text: Built by
+        - link "Embark" [ref=f7e144] [cursor=pointer]:
+          - /url: https://embarknow.co.uk
+        - text: . Copyright © Nigella Lawson
+  - iframe [active] [ref=f7e147]:
+    - article [ref=f11e4]:
+      - generic [ref=f11e12]:
+        - heading [level=1] [ref=f11e13]:
+          - strong [ref=f11e14]: Nigella.com
+          - text: bittet um Ihre Einwilligung zur Verwendung Ihrer personenbezogenen Daten, wie eindeutigen Kennungen und Browserdaten, für die folgenden Zwecke
+        - group [ref=f11e15]:
+          - generic "[+] Speichern von oder Zugriff auf Informationen auf einem Endgerät" [ref=f11e16] [cursor=pointer]
+        - group [ref=f11e17]:
+          - generic "[+] Personalisierte Werbung und Inhalte, Messung von Werbeleistung und der Performance von Inhalten, Zielgruppenforschung sowie Entwicklung und Verbesserung von Angeboten" [ref=f11e18] [cursor=pointer]
+        - group [ref=f11e19]:
+          - generic "[+] Genaue Standortdaten und Identifikation durch Scannen von Endgeräten" [ref=f11e20] [cursor=pointer]
+        - paragraph [ref=f11e21]:
+          - text: Die oben beschriebenen gesammelten Daten werden von dieser Website oder dieser Anwendung verwendet und wir können sie mit unseren
+          - link "1758 Partnern" [ref=f11e22] [cursor=pointer]:
+            - /url: "#"
+          - text: teilen, speichern und zu den gleichen Zwecken zur Verfügung stellen.
+        - paragraph [ref=f11e23]: Wir informieren Sie, dass einige Partner sich auf ihr berechtigtes Interesse zur Verarbeitung Ihrer Daten berufen und andere Ihre Zustimmung einholen. Durch Klicken auf die Schaltfläche „Ablehnen“ lehnen Sie Verarbeitungsaktivitäten ab, die auf Ihrer Zustimmung beruhen. Für Aktivitäten, die auf berechtigtem Interesse basieren, können Sie Ihre Präferenzen zur Ablehnung verwalten.
+        - paragraph [ref=f11e24]: Sie können Ihre Einwilligung jederzeit über einen Link oder eine Schaltfläche am unteren Rand unserer Seiten widerrufen und Ihre Präferenzen ändern.
+        - link "Datenschutzrichtlinie" [ref=f11e25] [cursor=pointer]:
+          - /url: https://www.nigella.com/privacy-policy
+      - navigation [ref=f11e26]:
+        - button "Ablehnen" [ref=f11e28] [cursor=pointer]
+        - button "Einstellungen" [ref=f11e30] [cursor=pointer]
+        - button "Alle akzeptieren" [active] [ref=f11e32] [cursor=pointer]

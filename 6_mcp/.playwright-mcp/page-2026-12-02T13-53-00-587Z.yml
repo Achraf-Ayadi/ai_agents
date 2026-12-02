@@ -1,0 +1,148 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - link "Skip to content" [ref=f3e3] [cursor=pointer]:
+      - /url: "#main"
+    - generic [ref=f3e5]:
+      - button "Main menu for Allrecipes" [ref=f3e7] [cursor=pointer]
+      - link "Visit Allrecipes' homepage" [ref=f3e12] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e13]: Allrecipes
+      - list [ref=f3e17]:
+        - listitem [ref=f3e18]:
+          - search [ref=f3e20]:
+            - generic [ref=f3e21]:
+              - generic [ref=f3e22]: Search the site
+              - textbox "Search the site" [ref=f3e23]:
+                - /placeholder: Find a recipe or ingredient
+              - button "Click to search" [ref=f3e24] [cursor=pointer]
+        - listitem [ref=f3e27]:
+          - button "MyRecipes menu" [ref=f3e28] [cursor=pointer]
+        - listitem [ref=f3e31]:
+          - link "Get the MyRecipes app" [ref=f3e32] [cursor=pointer]:
+            - /url: https://www.myrecipes.com/app?regSource=vm7pic&utm_source=alrcom&utm_campaign=nav&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_NAV_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRNAVBR_XX_MOD_DSG_FEATR_20260824
+  - main [ref=f3e35]:
+    - generic [ref=f3e36]:
+      - img "404 Not Found" [ref=f3e39]
+      - heading "Oops! This isn’t all it was cracked up to be." [level=2] [ref=f3e40]
+      - paragraph [ref=f3e41]: The page you're looking for is unavailable. Please try again by using our menu or search options above.
+  - contentinfo [ref=f3e42]:
+    - generic [ref=f3e43]:
+      - generic [ref=f3e44]:
+        - link "Visit Allrecipes' homepage" [ref=f3e46] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f3e47]: Allrecipes
+        - generic [ref=f3e53]:
+          - paragraph [ref=f3e55]: Save our recipes & more on the MyRecipes app!
+          - generic [ref=f3e56]:
+            - link "Download on the App Store" [ref=f3e57] [cursor=pointer]:
+              - /url: https://www.myrecipes.com/app?regSource=4y08n5&utm_source=alrcom&utm_campaign=footer-banner&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_FTB_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRFOOTB_XX_MOD_DSG_FEATR_20260824
+            - link "Get it on Google Play" [ref=f3e58] [cursor=pointer]:
+              - /url: https://www.myrecipes.com/app?regSource=4y08n5&utm_source=alrcom&utm_campaign=footer-banner&utm_medium=onsite&utm_content=082426&campaign_name=MYR_GLBE_APP_FTB_ALR_EVRGR&adset_name=SITEV_XXXX_XX_COUSA_XXXXX_XX&ad_name=MYRFOOTB_XX_MOD_DSG_FEATR_20260824
+        - button "Newsletters" [ref=f3e60] [cursor=pointer]
+        - generic [ref=f3e63]:
+          - generic [ref=f3e64]: Follow Us
+          - list [ref=f3e65]:
+            - listitem [ref=f3e66]:
+              - link "Visit Allrecipes's Facebook" [ref=f3e67] [cursor=pointer]:
+                - /url: https://www.facebook.com/allrecipes
+            - listitem [ref=f3e70]:
+              - link "Visit Allrecipes's Instagram" [ref=f3e71] [cursor=pointer]:
+                - /url: https://www.instagram.com/allrecipes/
+            - listitem [ref=f3e74]:
+              - link "Visit Allrecipes's Pinterest" [ref=f3e75] [cursor=pointer]:
+                - /url: https://www.pinterest.com/allrecipes/
+            - listitem [ref=f3e78]:
+              - link "Visit Allrecipes's TikTok" [ref=f3e79] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@allrecipes
+            - listitem [ref=f3e82]:
+              - link "Visit Allrecipes's YouTube" [ref=f3e83] [cursor=pointer]:
+                - /url: https://www.youtube.com/allrecipes
+            - listitem [ref=f3e86]:
+              - link "Visit Allrecipes's Flipboard" [ref=f3e87] [cursor=pointer]:
+                - /url: https://flipboard.com/@Allrecipes
+            - listitem [ref=f3e90]:
+              - link "Visit Allrecipes's Google profile" [ref=f3e91] [cursor=pointer]:
+                - /url: https://profile.google.com/@allrecipes
+      - generic [ref=f3e94]:
+        - navigation "Footer" [ref=f3e95]:
+          - list [ref=f3e96]:
+            - listitem [ref=f3e97]:
+              - link "Dinners" [ref=f3e98] [cursor=pointer]:
+                - /url: https://www.allrecipes.com/recipes/17562/dinner/
+            - listitem [ref=f3e99]:
+              - link "Meals" [ref=f3e100] [cursor=pointer]:
+                - /url: https://www.allrecipes.com/recipes/
+            - listitem [ref=f3e101]:
+              - link "Ingredients" [ref=f3e102] [cursor=pointer]:
+                - /url: https://www.allrecipes.com/recipes/17567/ingredients/
+            - listitem [ref=f3e103]:
+              - link "Occasions" [ref=f3e104] [cursor=pointer]:
+                - /url: https://www.allrecipes.com/recipes/85/holidays-and-events/
+            - listitem [ref=f3e105]:
+              - link "Cuisines" [ref=f3e106] [cursor=pointer]:
+                - /url: https://www.allrecipes.com/recipes/86/world-cuisine/
+            - listitem [ref=f3e107]:
+              - link "Kitchen Tips" [ref=f3e108] [cursor=pointer]:
+                - /url: https://www.allrecipes.com/in-the-kitchen-6653922
+            - listitem [ref=f3e109]:
+              - link "News" [ref=f3e110] [cursor=pointer]:
+                - /url: https://www.allrecipes.com/food-news-trends/
+            - listitem [ref=f3e111]:
+              - link "Features" [ref=f3e112] [cursor=pointer]:
+                - /url: https://www.allrecipes.com/recipes/1642/everyday-cooking/
+            - listitem [ref=f3e113]:
+              - link "Video" [ref=f3e114] [cursor=pointer]:
+                - /url: https://www.allrecipes.com/video
+        - list [ref=f3e115]:
+          - listitem [ref=f3e116]:
+            - link "About Us" [ref=f3e117] [cursor=pointer]:
+              - /url: /about-us-6648102
+          - listitem [ref=f3e118]:
+            - link "Editorial Process" [ref=f3e119] [cursor=pointer]:
+              - /url: /about-us-6648102#toc-editorial-guidelines
+          - listitem [ref=f3e120]:
+            - link "Privacy Policy" [ref=f3e121] [cursor=pointer]:
+              - /url: https://www.people.inc/brands-privacy
+          - listitem [ref=f3e122]:
+            - link "Product Vetting" [ref=f3e123] [cursor=pointer]:
+              - /url: /about-us-6648102#toc-product-reviews
+          - listitem [ref=f3e124]:
+            - link "Terms of Service" [ref=f3e125] [cursor=pointer]:
+              - /url: https://www.people.inc/brands-termsofservice
+          - listitem [ref=f3e126]:
+            - link "Advertise" [ref=f3e127] [cursor=pointer]:
+              - /url: https://www.people.inc/brands/food-drink/allrecipes
+          - listitem [ref=f3e128]:
+            - link "Careers" [ref=f3e129] [cursor=pointer]:
+              - /url: https://www.people.inc/careers
+          - listitem [ref=f3e130]:
+            - link "Contact" [ref=f3e131] [cursor=pointer]:
+              - /url: /about-us-6648102#toc-contact-us
+          - listitem [ref=f3e132]:
+            - button "EU Privacy" [ref=f3e133] [cursor=pointer]
+          - listitem [ref=f3e134]:
+            - link "Manage Your Magazine Subscription" [ref=f3e135] [cursor=pointer]:
+              - /url: https://w1.buysub.com/servlet/CSGateway?cds_mag_code=ALR
+          - listitem [ref=f3e136]:
+            - link "Magazine Subscription Help" [ref=f3e137] [cursor=pointer]:
+              - /url: https://www.magazines.com/customer-care
+    - generic [ref=f3e144]:
+      - text: Allrecipes is part of the
+      - link "People Inc." [ref=f3e145] [cursor=pointer]:
+        - /url: https://www.people.inc
+      - text: publishing family.
+  - dialog "We Care About Your Privacy" [ref=f3e147]:
+    - generic [ref=f3e149]:
+      - generic [ref=f3e151]:
+        - heading "We Care About Your Privacy" [level=2] [ref=f3e152]
+        - generic [ref=f3e153]: We and our 100 partners store and/or access information on a device, such as unique IDs in cookies to process personal data. You may accept or manage your choices by clicking below, including your right to object where legitimate interest is used, or at any time in the privacy policy page. These choices will be signaled to our partners and will not affect browsing data.
+        - generic [ref=f3e154]:
+          - heading "We and our partners process data to provide:" [level=3] [ref=f3e155]
+          - paragraph [ref=f3e157]:
+            - text: Store and/or access information on a device. Use limited data to select advertising. Create profiles for personalised advertising. Use profiles to select personalised advertising. Create profiles to personalise content. Use profiles to select personalised content. Measure advertising performance. Measure content performance. Understand audiences through statistics or combinations of data from different sources. Develop and improve services. Use limited data to select content.
+            - button "List of Partners (vendors)" [ref=f3e158] [cursor=pointer]
+      - generic [ref=f3e160]:
+        - button "Accept All" [ref=f3e161] [cursor=pointer]
+        - button "Reject All" [ref=f3e162] [cursor=pointer]
+        - button "Show Purposes, Opens the preference center dialog" [ref=f3e163] [cursor=pointer]: Show Purposes
+    - button "Close" [ref=f3e165] [cursor=pointer]

@@ -1,27 +1,28 @@
-# Banoffee Pie Recipe
+# Banoffee Pie - Quick Summary
 
-## Ingredients
-- 4 bananas, sliced
-- 394g caramel or dulce de leche
-- 300ml double cream
-- Dark chocolate (optional)
+A classic no-bake dessert featuring a buttery biscuit crust, a rich caramel (dulce de leche) layer, sliced bananas, and a light whipped cream topping. finished with a chocolate garnish. This version is inspired by a popular BBC Good Food Banoffee Pie recipe.
 
-### For the pastry
-- 100g butter, chilled (plus extra for greasing)
-- 200g plain flour
-- 1 medium egg, separated
-- 1 tbsp golden caster sugar
+## Ingredients (serves 8)
+- 300 g digestive biscuits (or graham crackers), finely crushed
+- 120 g unsalted butter, melted
+- 400 g dulce de leche or ready-made caramel
+- 3–4 ripe bananas, sliced
+- 300 ml heavy cream (or whipping cream)
+- 2–3 tbsp powdered sugar (optional, for sweetness) 
+- 1 tsp vanilla extract (optional)
+- Cocoa powder or dark chocolate shavings, for topping
 
-## Method
-1. Make the pastry case: Put butter and flour in a food processor and pulse until it resembles fresh breadcrumbs. Add egg yolk and sugar, pulse again, then add very cold water a tbsp at a time until dough comes together.
-2. Knead dough gently by hand until smooth ball forms. Wrap in cling film and chill for 30 minutes.
-3. Heat oven to 190C/170C fan/gas 4. Grease a 23cm loose bottomed fluted tart tin. Roll out pastry and line the tin, leaving about 0.5cm of pastry over the edge and snip to length.
-4. Line base with baking parchment and weigh down with baking beans/uncooked rice. Bake for 15 minutes. Remove parchment and beans, brush pastry with beaten egg white and bake another 15-20 minutes until golden and cooked. Cool completely.
-5. Spread half the caramel on the pastry case, layer bananas on top, then cover with remaining caramel. Chill in fridge.
-6. Whip the cream until thick and spoon over the tart. Grate dark chocolate over to garnish if using.
+## Instructions (summary)
+1. Make the crust: Mix the crushed biscuits with melted butter. Press the mixture firmly into the base of a 23 cm (9 inch) springform tin. Chill in the fridge until firm.
+2. Layer with caramel: Spread the dulce de leche evenly over the biscuit crust.
+3. Add bananas: Arrange banana slices on top of the caramel.
+4. Whip cream: Beat the cream with sugar and vanilla until soft peaks form. Spread or pipe over the bananas.
+5. Chill and serve: Refrigerate for at least 2 hours to set. Just before serving, dust with cocoa powder or sprinkle with chocolate shavings.
 
-## Notes
-- Serves 8-10.
-- Prep time: 30 minutes.
-- Cook time: 30-35 minutes.
-- An easy family favorite. Recommended to serve with a generous dollop of cream.
+## Tips
+- Use very ripe bananas for maximum sweetness and flavor.
+- Chill the crust well before adding caramel for a crisper base.
+- You can alternate layers with a thin layer of grated chocolate for extra texture.
+
+## Source
+Based on a BBC Good Food Banoffee Pie recipe: https://www.bbcgoodfood.com/recipes/banoffee-pie
