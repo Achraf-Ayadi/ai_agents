@@ -23,6 +23,7 @@ class WebSearchPlan(BaseModel):
 planner_agent = Agent(
     name="PlannerAgent",
     instructions=INSTRUCTIONS,
-    model="gpt-5-nano",
+    model="gpt-6-luna",
+    reasoning_effort="none",
     output_type=WebSearchPlan,
 )

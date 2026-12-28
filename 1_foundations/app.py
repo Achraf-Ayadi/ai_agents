@@ -243,7 +243,10 @@ Most visitors are recruiters or hiring managers; some are potential clients. Ans
         done = False
         while not done:
             response = self.openai.chat.completions.create(
-                model="gpt-5-nano", messages=messages, tools=tools
+                model="gpt-6-luna",
+                reasoning_effort="none",  # Pflicht für Tools über Chat Completions
+                messages=messages,
+                tools=tools,
             )
             if response.choices[0].finish_reason == "tool_calls":
                 message = response.choices[0].message

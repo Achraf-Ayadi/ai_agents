@@ -36,7 +36,8 @@ class Creator(RoutedAgent):
     def __init__(self, name) -> None:
         super().__init__(name)
         model_client = OpenAIChatCompletionClient(
-            model="gpt-5-nano",
+            model="gpt-6-luna",
+            reasoning_effort="none",
             temperature=1.0,
             model_info=ModelInfo(
                 vision=True,
